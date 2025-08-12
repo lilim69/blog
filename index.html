@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HACKERIN - Blog de Desarrollo Web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">HACKERIN</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Recursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section">
+    <video autoplay muted loop playsinline>
+      <source src="imagenes/videopre.mp4" type="video/mp4">
+    </video>
+    <div class="container hero-overlay">
+      <h1 class="fw-bold">Bienvenida a HACKERIN</h1>
+      <p>Explora artículos, recursos, guías y motivación para crecer en el mundo del desarrollo web.</p>
+      <a href="galeria.html" class="btn btn-outline-light mt-3">Explora Recursos</a>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center text-center">
+        <div class="col-md-12">
+          <h2>¿De qué trata este blog?</h2>
+          <p>Este blog está dedicado a mujeres apasionadas por el desarrollo web. Aquí encontrarás inspiración,
+            herramientas, experiencias reales y consejos útiles para potenciar tu camino como dev.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1500">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="imagenes/1.jpg" class="d-block img-fluid mx-auto" alt="mujer1">
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/2.jpg" class="d-block img-fluid mx-auto" alt="mujer2">
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/3.jpg" class="d-block img-fluid mx-auto" alt="mujer3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4 fw-bold">Explora por categorías</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow category-card">
+            <div class="card-body">
+              <div class="icon mb-3"><i class="bi bi-laptop"></i></div>
+              <h5 class="card-title fw-bold">Frontend</h5>
+              <p class="card-text">HTML, CSS, JavaScript, diseño web responsive y más.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow category-card">
+            <div class="card-body">
+              <div class="icon mb-3"><i class="bi bi-server"></i></div>
+              <h5 class="card-title fw-bold">Backend</h5>
+              <p class="card-text">PHP, Node.js, bases de datos, APIs y lógica de servidor.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow category-card">
+            <div class="card-body">
+              <div class="icon mb-3"><i class="bi bi-people"></i></div>
+              <h5 class="card-title fw-bold">Carrera & Comunidad</h5>
+              <p class="card-text">Consejos laborales, entrevistas, portafolio y redes de apoyo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonios-section">
+    <h2 class="titulo-testimonios">Historias que inspiran</h2>
+    <div class="slider-wrapper">
+      <div class="slider-container">
+        <div class="slider">
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per1.png" alt="Desarrolladora 1"></div>
+            <h3>Ana Martínez</h3>
+            <p>"Empecé sin saber nada de programación y ahora trabajo como frontend en una startup."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per2.png" alt="Desarrolladora 2"></div>
+            <h3>Laura Gómez</h3>
+            <p>"Gracias a la comunidad aprendí a crear proyectos reales y mejoré mi portafolio."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per3.png" alt="Desarrolladora 3"></div>
+            <h3>María Pérez</h3>
+            <p>"No tengas miedo de equivocarte, cada error es una oportunidad para aprender."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per4.png" alt="Desarrolladora 4"></div>
+            <h3>Carmen Ruiz</h3>
+            <p>"Mi primer proyecto fue un caos, pero fue el inicio de mi carrera como backend."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per5.png" alt="Desarrolladora 5"></div>
+            <h3>Lucía Fernández</h3>
+            <p>"La clave está en practicar todos los días, aunque sea un poco."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per1.png" alt="Desarrolladora 1"></div>
+            <h3>Ana Martínez</h3>
+            <p>"Empecé sin saber nada de programación y ahora trabajo como frontend en una startup."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per2.png" alt="Desarrolladora 2"></div>
+            <h3>Laura Gómez</h3>
+            <p>"Gracias a la comunidad aprendí a crear proyectos reales y mejoré mi portafolio."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per3.png" alt="Desarrolladora 3"></div>
+            <h3>María Pérez</h3>
+            <p>"No tengas miedo de equivocarte, cada error es una oportunidad para aprender."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per4.png" alt="Desarrolladora 4"></div>
+            <h3>Carmen Ruiz</h3>
+            <p>"Mi primer proyecto fue un caos, pero fue el inicio de mi carrera como backend."</p>
+          </div>
+
+          <div class="tarjeta">
+            <div class="foto"><img src="imagenes/per5.png" alt="Desarrolladora 5"></div>
+            <h3>Lucía Fernández</h3>
+            <p>"La clave está en practicar todos los días, aunque sea un poco."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4 text-center">Artículos recientes</h2>
+      <div class="row justify-content-center g-4">
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="imagenes/flex.jpg" class="card-img-top" alt="Artículo 1">
+            <div class="card-body">
+              <h5 class="card-title">Guía completa de Flexbox</h5>
+              <p class="card-text">Aprende a dominar Flexbox para hacer layouts modernos y flexibles.</p>
+              <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" target="_blank"
+                class="btn btn-primary">Leer más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="imagenes/css.png" class="card-img-top" alt="Artículo 2">
+            <div class="card-body">
+              <h5 class="card-title">CSS Grid desde cero</h5>
+              <p class="card-text">Descubre cómo usar CSS Grid para crear diseños responsivos y potentes.</p>
+              <a href="https://css-tricks.com/snippets/css/complete-guide-grid/" class="btn btn-outline-primary">Leer
+                más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="imagenes/animaciones.jpg" class="card-img-top" alt="Artículo 3">
+            <div class="card-body">
+              <h5 class="card-title">Animaciones con CSS</h5>
+              <p class="card-text">Agrega vida a tus interfaces con transiciones y animaciones suaves.</p>
+              <a href="https://developer.mozilla.org/es/docs/Web/CSS/CSS_animations/Using_CSS_animations"
+                class="btn btn-outline-primary">Leer más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="boton-galeria mt-5 text-center">
+        <a href="galeria.html" class="btn btn-info">Aprende más en nuestra galería</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 text-center">
+    <div class="container">
+      <h2>¿Lista para llevar tu desarrollo web al siguiente nivel?</h2>
+      <p>Suscríbete al blog y no te pierdas ningún recurso, consejo o artículo nuevo.</p>
+      <a href="contacto.html" class="btn btn-primary btn-lg">Contáctanos</a>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2025 Hackerin. Hecho con amor para desarrolladoras por desarrolladoras.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scipt.js"></script>
+</body>
+
+</html>
